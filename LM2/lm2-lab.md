@@ -36,3 +36,8 @@ Export Location: C:\Users\student\Documents\Powershell-Intermediate\powershell-i
 
 File Name: employee-report.csv
 
+CSV advantage: The spreadsheet layout is easy to understand. 
+
+JSON advantage: It seems designed to adjust the values easily. 
+
+Which format is better for automation? Due to the easy to adjust nature of it, I'd think JSON.  
