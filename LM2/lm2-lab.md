@@ -24,3 +24,10 @@ Purpose of the foreach loop: For every line of data in the csv file, it pulls an
 
 Number of records processed: 75
 
+Fields included:
+
+FirstName LastName Department Location
+
+Why each field is useful: First name and last name obviously let you see the name of the employee, which is pretty vital information. 
+
+The department field and the location field could allow for organization to be done to the data. If you want to see all the HR employees, or all the people in Minneapolis, having that field is useful. Plus, if there are two people with the same name, haivng the department and location makes it less likely for two people on the list with the same name to be mistakenly perceived as one person who accidentally had their name twice in the data.
