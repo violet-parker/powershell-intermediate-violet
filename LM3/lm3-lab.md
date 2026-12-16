@@ -19,3 +19,8 @@ Three useful properties:
 3: SID (S-1-5-21-491484487-3565754782-1880736951-502)
 
 Number of disabled accounts: 5
+
+Number of accounts missing information: 13
+
+Type of Missing information found: Department, EmailAddress, and/or OfficePhone.
+
