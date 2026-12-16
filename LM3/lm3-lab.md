@@ -30,3 +30,8 @@ One Empty Group: DnsAdmins
 
 One Administrative Group: Hyper-V Administrators
 
+33 PCs (3 are Old)
+
+5 Servers  
+
+43 Workstations
