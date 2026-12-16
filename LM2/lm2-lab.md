@@ -14,4 +14,9 @@ One example record:
 
 Lisa Johnson Minneapolis IT
 
+Property 1: Department (eg: HR)
+
+Property 2: FirstName (eg: Sarah)
+
+Property 3: LastName (eg: Rodriguez)
 
