@@ -24,3 +24,9 @@ Number of accounts missing information: 13
 
 Type of Missing information found: Department, EmailAddress, and/or OfficePhone.
 
+Total groups: 65
+
+One Empty Group: DnsAdmins
+
+One Administrative Group: Hyper-V Administrators
+
